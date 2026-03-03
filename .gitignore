@@ -1,0 +1,7 @@
+.env
+.session/
+downloads/
+manifests.txt
+__pycache__/
+*.pyc
+debug_page.png
